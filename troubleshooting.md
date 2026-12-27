@@ -39,3 +39,16 @@ The API key is missing, expired, or typed incorrectly.
 1. Check that the request includes the header `Authorization: Bearer <your API key>`.
 2. In **Settings > API keys**, check that the key is active.
 3. If the key has expired, create a new one and update your request.
+
+## The API returns a 429 error
+
+**Cause**
+
+Your API key sent too many requests in a short time.
+
+**Solution**
+
+1. Wait one minute, and then send the request again.
+2. If the error returns, wait longer before each new attempt.
+3. To send fewer requests, set the `limit` parameter to `100`, so that each request returns more findings.
+4. If several tools use the same API key, run them at different times.

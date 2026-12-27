@@ -73,4 +73,4 @@ curl "https://api.quillgate.example/v1/findings?confidence=medium&limit=1" \
 | --- | --- | --- |
 | `400` | A parameter is not valid. | Check the parameter values in the table above. |
 | `401` | The API key is missing or not valid. | See [The API returns a 401 error](troubleshooting.md#the-api-returns-a-401-error). |
-| `429` | Too many requests. | Wait, and then try again. |
+| `429` | Too many requests. | See [The API returns a 429 error](troubleshooting.md#the-api-returns-a-429-error). |
