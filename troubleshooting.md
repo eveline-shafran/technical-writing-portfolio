@@ -52,3 +52,4 @@ Your API key sent too many requests in a short time.
 2. If the error returns, wait longer before each new attempt.
 3. To send fewer requests, set the `limit` parameter to `100`, so that each request returns more findings.
 4. If several tools use the same API key, run them at different times.
+5. If you are getting findings page by page, remember that each page counts as a request. Add a short wait between pages.
