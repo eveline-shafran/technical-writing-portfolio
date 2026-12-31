@@ -24,5 +24,6 @@ Quillgate never changes an account. You decide what to do with each finding.
 ## Where to go next
 
 - **Review your first finding:** [Review an inactive admin account](review-inactive-admin.md)
+- **Set up Quillgate:** [Connect your identity provider](connect-identity-provider.md)
 - **Get findings from your own tools:** [List findings with the API](api-list-findings.md)
 - **Fix a problem:** [Troubleshooting](troubleshooting.md)
